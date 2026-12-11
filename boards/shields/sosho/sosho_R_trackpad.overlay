@@ -17,6 +17,10 @@ zip_xy_to_scroll_mapperを使います。
 ポインティングデバイスの動きをスクロールに変換してくれます。
 input-processors = <&zip_xy_to_scroll_mapper>;
 
+・移動を反転したいとき
+zip_xy_transformを使います。
+これは&glidepoint_split_listenerと&trackball_split_listenerで実際に使っています。
+
 このオプションは複数併記することもできます。
 input-processors = <&zip_xy_scaler 1 3>,<&zip_xy_to_scroll_mapper>;
 
