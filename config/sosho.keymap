@@ -32,6 +32,7 @@
 		//左クリックのコンボ 19はJのキー 20はKのキーに相当します。
 	    combo_LCLK {
             timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
             key-positions = <19 20>;
             bindings = <&mkp LCLK>;
         };
@@ -39,6 +40,7 @@
 		//右クリックのコンボ 20 K 21 L
         combo_RCLK {
             timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
             key-positions = <20 21>;
             bindings = <&mkp RCLK>;
         };
@@ -46,6 +48,7 @@
 		//ホイールクリックのコンボ 19 J 21 L
 	    combo_MCLK {
             timeout-ms = <90>;
+            require-prior-idle-ms = <150>;
             key-positions = <19 21>;
             bindings = <&mkp MCLK>;
         };
