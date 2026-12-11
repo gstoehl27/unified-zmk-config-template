@@ -42,6 +42,6 @@ https://zmk.dev/docs/keymaps/input-processors
 
 &trackball_split { status = "okay"; };
 &trackball_split_listener {
-	status = "okay"; 
-	//input-processors = <&zip_xy_scaler 1 3>,<&zip_xy_to_scroll_mapper>;
+	status = "okay";
+	input-processors = <&zip_xy_to_scroll_mapper>;
 };
