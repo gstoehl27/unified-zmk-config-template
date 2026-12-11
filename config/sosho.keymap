@@ -53,24 +53,24 @@
             bindings = <&mkp MCLK>;
         };
 
-		//E+U でスペースを送るコンボ (3=E, 7=U)
+		//Dvorak E+U（物理 D+F）でスペースを送るコンボ
 		combo_EU_SPC {
 			timeout-ms = <50>;
-			key-positions = <3 7>;
+			key-positions = <15 16>;
 			bindings = <&kp SPACE>;
 		};
 
-		//O+U でエンターを送るコンボ (9=O, 7=U)
+		//Dvorak O+U（物理 S+F）でエンターを送るコンボ
 		combo_OU_ENT {
 			timeout-ms = <50>;
-			key-positions = <9 7>;
+			key-positions = <14 16>;
 			bindings = <&kp ENTER>;
 		};
 
-		//E+O でエスケープを送るコンボ (3=E, 9=O)
+		//Dvorak O+E（物理 S+D）でエスケープを送るコンボ
 		combo_EO_ESC {
 			timeout-ms = <50>;
-			key-positions = <3 9>;
+			key-positions = <14 15>;
 			bindings = <&kp ESC>;
 		};
 
