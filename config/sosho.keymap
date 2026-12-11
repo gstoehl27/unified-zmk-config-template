@@ -50,6 +50,20 @@
             bindings = <&mkp MCLK>;
         };
 
+		//E+U でスペースを送るコンボ (3=E, 7=U)
+		combo_EU_SPC {
+			timeout-ms = <50>;
+			key-positions = <3 7>;
+			bindings = <&kp SPACE>;
+		};
+
+		//O+U でエンターを送るコンボ (9=O, 7=U)
+		combo_OU_ENT {
+			timeout-ms = <50>;
+			key-positions = <9 7>;
+			bindings = <&kp ENTER>;
+		};
+
     };
 };
 
