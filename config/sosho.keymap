@@ -9,7 +9,7 @@
 
 / {
 	behaviors {
-        ec_ms_l: ec_ms_h {
+        ec_ms_h {
             compatible = "zmk,behavior-encoder-mouse-scroll";
             #sensor-binding-cells = <2>;
         };
@@ -88,7 +88,7 @@ keymap {
             &kp LSHFT  &kp Z   &kp X  &kp C  &kp V  &kp B      &kp N  &kp M  &kp COMMA  &kp DOT  &kp SLASH &kp LSHFT
             &kp ESC    &kp LALT              &mo 2  &kp SPACE  &mo 1  &kp LA(GRAVE)              &mo 3     &kp LGUI
         >;
-		//&ec_ms_lとrは、上のビヘイビアで作ったもの。レイヤー0では左手のエンコーダで音量の上下ができます。
+		//&ec_ms_rは、上のビヘイビアで作ったもの。レイヤー0では左手のエンコーダで音量の上下ができます。
         sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &ec_ms_r SCRL_DOWN SCRL_UP>;
     };
 	
@@ -108,9 +108,6 @@ keymap {
             &trans &kp F11 &kp F12 &kp F13 &kp F14 &kp F15    &trans  &kp SEMI  &kp SQT   &trans    &kp QMARK  &kp BSLH
             &trans &trans                  &trans  &trans     &trans  &trans                        &trans     &trans
         >;
-		//レイヤー2のときだけ、左手のエンコーダを回すとボリュームの上下ができるようになっています。
-		sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &ec_ms_r SCRL_DOWN SCRL_UP>;
-
     };
 
     layer_3 {
