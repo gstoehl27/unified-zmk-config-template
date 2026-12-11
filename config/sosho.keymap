@@ -52,6 +52,7 @@
 		//Dvorak E+U（物理 D+F）でスペースを送るコンボ
 		combo_EU_SPC {
 			timeout-ms = <50>;
+			require-prior-idle-ms = <150>;
 			key-positions = <15 16>;
 			bindings = <&kp SPACE>;
 		};
@@ -59,6 +60,7 @@
 		//Dvorak O+U（物理 S+F）でエンターを送るコンボ
 		combo_OU_ENT {
 			timeout-ms = <50>;
+			require-prior-idle-ms = <150>;
 			key-positions = <14 16>;
 			bindings = <&kp ENTER>;
 		};
@@ -66,6 +68,7 @@
 		//Dvorak O+E（物理 S+D）でエスケープを送るコンボ
 		combo_EO_ESC {
 			timeout-ms = <50>;
+			require-prior-idle-ms = <150>;
 			key-positions = <14 15>;
 			bindings = <&kp ESC>;
 		};
