@@ -27,7 +27,7 @@
         compatible = "zmk,combos";
 		//左クリックのコンボ 19はJのキー 20はKのキーに相当します。
 	    combo_LCLK {
-            timeout-ms = <50>;
+            timeout-ms = <30>;
             require-prior-idle-ms = <250>;
             key-positions = <19 20>;
             bindings = <&mkp LCLK>;
@@ -35,7 +35,7 @@
 
 		//右クリックのコンボ 20 K 21 L
         combo_RCLK {
-            timeout-ms = <50>;
+            timeout-ms = <30>;
             require-prior-idle-ms = <250>;
             key-positions = <20 21>;
             bindings = <&mkp RCLK>;
@@ -43,7 +43,7 @@
 
 		//ホイールクリックのコンボ 19 J 21 L
 	    combo_MCLK {
-            timeout-ms = <90>;
+            timeout-ms = <30>;
             require-prior-idle-ms = <250>;
             key-positions = <19 21>;
             bindings = <&mkp MCLK>;
@@ -51,7 +51,7 @@
 
 		//Dvorak E+U（物理 D+F）でスペースを送るコンボ
 		combo_EU_SPC {
-			timeout-ms = <50>;
+			timeout-ms = <30>;
 			require-prior-idle-ms = <250>;
 			key-positions = <15 16>;
 			bindings = <&kp SPACE>;
@@ -59,7 +59,7 @@
 
 		//Dvorak O+U（物理 S+F）でエンターを送るコンボ
 		combo_OU_ENT {
-			timeout-ms = <50>;
+			timeout-ms = <30>;
 			require-prior-idle-ms = <250>;
 			key-positions = <14 16>;
 			bindings = <&kp ENTER>;
@@ -67,7 +67,7 @@
 
 		//Dvorak O+E（物理 S+D）でエスケープを送るコンボ
 		combo_EO_ESC {
-			timeout-ms = <50>;
+			timeout-ms = <30>;
 			require-prior-idle-ms = <250>;
 			key-positions = <14 15>;
 			bindings = <&kp ESC>;
@@ -75,7 +75,7 @@
 
 		//Dvorak N+S（物理 L+'）でマイナス記号を送るコンボ
 		combo_NS_MIN {
-			timeout-ms = <90>;
+			timeout-ms = <30>;
 			require-prior-idle-ms = <250>;
 			key-positions = <21 22>;
 			bindings = <&kp APOSTROPHE>;
