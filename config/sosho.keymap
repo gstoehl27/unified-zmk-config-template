@@ -78,7 +78,7 @@
 			timeout-ms = <90>;
 			require-prior-idle-ms = <250>;
 			key-positions = <21 22>;
-			bindings = <&kp MINUS>;
+			bindings = <&kp APOSTROPHE>;
 		};
 
     };
