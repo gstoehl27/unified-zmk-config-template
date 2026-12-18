@@ -75,7 +75,7 @@
 
 		//Dvorak N+S（物理 L+'）でマイナス記号を送るコンボ
 		combo_NS_MIN {
-			timeout-ms = <50>;
+			timeout-ms = <90>;
 			require-prior-idle-ms = <250>;
 			key-positions = <21 22>;
 			bindings = <&kp MINUS>;
